@@ -1,0 +1,286 @@
+[
+  {
+    "name": "Bootcamp Welcome",
+    "description": "Introduction to the program, staff, and fellow students."
+  },
+  {
+    "name": "Learning Components + Time & Stress Management",
+    "description": "Overview of the learning methodology and strategies for managing the intensive workload."
+  },
+  {
+    "name": "Intro Careers & LMS",
+    "description": "Introduction to career services and how to navigate the Learning Management System."
+  },
+  {
+    "name": "Tech Industry overview",
+    "description": "A bird's-eye view of the current landscape of software development and tech roles."
+  },
+  {
+    "name": "Intro to AI",
+    "description": "Foundational concepts of Artificial Intelligence and its role in modern development."
+  },
+  {
+    "name": "Bootcamp Manifesto",
+    "description": "Establishing the core values, expectations, and code of conduct for the cohort."
+  },
+  {
+    "name": "Github and Markdown",
+    "description": "Learning version control basics and documentation using Markdown syntax."
+  },
+  {
+    "name": "Shell Basics & Computer Setup",
+    "description": "Configuring the local development environment and mastering the command line."
+  },
+  {
+    "name": "HTML and the Web",
+    "description": "Understanding how the internet works and building structure with semantic HTML."
+  },
+  {
+    "name": "Git CLI and Remote",
+    "description": "Managing code repositories using the Git Command Line Interface and GitHub."
+  },
+  {
+    "name": "Git Branches and PRs",
+    "description": "Collaborative workflow using branches and managing Pull Requests."
+  },
+  {
+    "name": "CSS Basics & Challenge Workflow",
+    "description": "Introduction to styling web pages and the process of solving design challenges."
+  },
+  {
+    "name": "CSS Positioning",
+    "description": "Deep dive into static, relative, absolute, fixed, and sticky positioning."
+  },
+  {
+    "name": "CSS Flexbox",
+    "description": "Building flexible one-dimensional layouts using the Flexbox model."
+  },
+  {
+    "name": "Career Session",
+    "description": "Professional development workshop focused on job market readiness."
+  },
+  {
+    "name": "Self-Directed Learning",
+    "description": "Dedicated time for students to review materials or work on personal focus areas."
+  },
+  {
+    "name": "CSS Structure",
+    "description": "Best practices for organizing stylesheets and using naming conventions like BEM."
+  },
+  {
+    "name": "CSS Grid",
+    "description": "Creating complex two-dimensional layouts using CSS Grid."
+  },
+  {
+    "name": "CSS Responsive / Active Learning",
+    "description": "Using Media Queries to ensure websites work across all device sizes."
+  },
+  {
+    "name": "Accessibility / Active Learning",
+    "description": "Implementing Web Accessibility (A11y) standards for inclusive user experiences."
+  },
+  {
+    "name": "Recap Project 1",
+    "description": "Review and consolidation of knowledge through the first project phase."
+  },
+  {
+    "name": "Project Presentation",
+    "description": "Demonstrating completed project work to the class and instructors."
+  },
+  {
+    "name": "JS Basics and Variables",
+    "description": "Introduction to JavaScript syntax, data types, and declaring variables."
+  },
+  {
+    "name": "JS DOM and Events",
+    "description": "Interacting with HTML elements and handling user interactions via JavaScript."
+  },
+  {
+    "name": "JS Conditions and Booleans",
+    "description": "Implementing logic and control flow using if/else statements and boolean values."
+  },
+  {
+    "name": "JS Objects and Arrays",
+    "description": "Managing complex data structures and collections in JavaScript."
+  },
+  {
+    "name": "JS Functions",
+    "description": "Writing reusable code blocks, understanding parameters, and return values."
+  },
+  {
+    "name": "HTML Forms",
+    "description": "Building interactive forms to capture user input."
+  },
+  {
+    "name": "JS Inputs and Strings / Active Learning",
+    "description": "Manipulating text data and handling live input from form fields."
+  },
+  {
+    "name": "JS Forms",
+    "description": "Handling form submission and validation using JavaScript."
+  },
+  {
+    "name": "JS createElement",
+    "description": "Dynamically generating and injecting HTML elements into the DOM."
+  },
+  {
+    "name": "CSS Animation",
+    "description": "Creating transitions and keyframe animations to enhance UI interactivity."
+  },
+  {
+    "name": "JS Loops",
+    "description": "Iterating over data sets using for, while, and forEach loops."
+  },
+  {
+    "name": "JS Array Methods",
+    "description": "Advanced data manipulation using map, filter, reduce, and find."
+  },
+  {
+    "name": "JS Structure",
+    "description": "Organizing JavaScript code into modules and clean architectural patterns."
+  },
+  {
+    "name": "JS Fetch",
+    "description": "Asynchronous programming and retrieving data from external APIs."
+  },
+  {
+    "name": "JS Error Handling / Active Learning",
+    "description": "Implementing try/catch blocks and debugging techniques."
+  },
+  {
+    "name": "Git Advanced",
+    "description": "Advanced version control techniques like rebasing, stashing, and merge conflict resolution."
+  },
+  {
+    "name": "JS Modern Syntax",
+    "description": "Exploring ES6+ features like destructuring, spread operators, and arrow functions."
+  },
+  {
+    "name": "React Basics",
+    "description": "Introduction to the React library, components, and the virtual DOM."
+  },
+  {
+    "name": "React Props",
+    "description": "Passing data between components using properties."
+  },
+  {
+    "name": "React Nesting",
+    "description": "Structuring complex UIs by nesting components and using composition."
+  },
+  {
+    "name": "React State 1",
+    "description": "Introduction to the useState hook for managing component-level data."
+  },
+  {
+    "name": "React with Arrays",
+    "description": "Rendering lists of components dynamically from array data."
+  },
+  {
+    "name": "React State 2",
+    "description": "Lifting state up and managing more complex state interactions."
+  },
+  {
+    "name": "React State 3",
+    "description": "Deep dive into state objects and functional state updates."
+  },
+  {
+    "name": "React Effects and Fetch",
+    "description": "Using the useEffect hook to handle side effects and API calls."
+  },
+  {
+    "name": "React with Local Storage / Active Learning",
+    "description": "Persisting application state in the browser's local storage."
+  },
+  {
+    "name": "React Custom Hook",
+    "description": "Abstracting logic into reusable custom React hooks."
+  },
+  {
+    "name": "Mock Interview",
+    "description": "Simulated technical or behavioral interview to practice job seeking skills."
+  },
+  {
+    "name": "Next.js Basics and Routing",
+    "description": "Introduction to the Next.js framework and file-based routing."
+  },
+  {
+    "name": "Next.js Dynamic Routes",
+    "description": "Creating pages based on dynamic URL parameters."
+  },
+  {
+    "name": "React Styled Components",
+    "description": "Using CSS-in-JS to style React components dynamically."
+  },
+  {
+    "name": "JS Unit Testing",
+    "description": "Writing tests for individual functions using frameworks like Jest."
+  },
+  {
+    "name": "React Component Testing",
+    "description": "Testing React components using React Testing Library."
+  },
+  {
+    "name": "React Global State",
+    "description": "Managing state across the entire application using Context API or similar tools."
+  },
+  {
+    "name": "React Data Fetching",
+    "description": "Advanced patterns for data fetching and caching (e.g., SWR or TanStack Query)."
+  },
+  {
+    "name": "React Immutable State",
+    "description": "Best practices for updating state without mutating original data structures."
+  },
+  {
+    "name": "Design Session",
+    "description": "Focus on UI/UX principles and collaborative design tools like Figma."
+  },
+  {
+    "name": "Backend Basics",
+    "description": "Introduction to Node.js and server-side development concepts."
+  },
+  {
+    "name": "Backend API Routes",
+    "description": "Creating server endpoints to handle HTTP requests."
+  },
+  {
+    "name": "Backend MongoDB",
+    "description": "Introduction to NoSQL databases and setting up MongoDB."
+  },
+  {
+    "name": "Backend Read",
+    "description": "Querying and retrieving data from a database."
+  },
+  {
+    "name": "Backend Create",
+    "description": "Implementing logic to save new data to a database."
+  },
+  {
+    "name": "Backend Update and Delete",
+    "description": "Completing CRUD operations to modify or remove database records."
+  },
+  {
+    "name": "Agile Workflow and User Stories",
+    "description": "Planning project features from the user's perspective using Agile methodologies."
+  },
+  {
+    "name": "How to Scrum & How to Code Review",
+    "description": "Learning the Scrum framework roles and how to provide constructive feedback on code."
+  },
+  {
+    "name": "Capstone Setup",
+    "description": "Initializing the final graduation project and team formation."
+  },
+  {
+    "name": "Capstone Sprint",
+    "description": "Dedicated development cycle for the final capstone project."
+  },
+  {
+    "name": "Graduation Preparation",
+    "description": "Final touches on portfolios and rehearsing for the final demo."
+  },
+  {
+    "name": "Graduation",
+    "description": "Final project presentations and celebration of program completion."
+  }
+]
