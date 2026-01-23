@@ -1,5 +1,9 @@
 [
   {
+    "name": "Session of the Day",
+    "description": ""
+  },
+  {
     "name": "Bootcamp Welcome",
     "description": "Introduction to the program, staff, and fellow students."
   },
@@ -80,8 +84,8 @@
     "description": "Implementing Web Accessibility (A11y) standards for inclusive user experiences."
   },
   {
-    "name": "Recap Project 1",
-    "description": "Review and consolidation of knowledge through the first project phase."
+    "name": "Recap Project",
+    "description": "Review and consolidation of knowledge through the project phase."
   },
   {
     "name": "Project Presentation",

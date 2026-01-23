@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Lesson of the Day",
+    "description": ""
+  },
+  {
+    "name": "Welcome & Coding Assessments",
+    "description": "Program orientation and evaluation of foundational programming logic and problem-solving skills."
+  },
+  {
+    "name": "TypeScript Essentials",
+    "description": "Transitioning from JavaScript to TypeScript, covering static typing, interfaces, and advanced types."
+  },
+  {
+    "name": "TypeScript with React",
+    "description": "Building type-safe user interfaces, managing props, state, and hooks with TypeScript."
+  },
+  {
+    "name": "TypeScript OOP & Generics",
+    "description": "Deep dive into Object-Oriented Programming patterns and creating reusable, type-safe components with Generics."
+  },
+  {
+    "name": "DOM Manipulation & ZOD",
+    "description": "Interacting with the browser document model and implementing schema validation using Zod."
+  },
+  {
+    "name": "TypeScript Testing",
+    "description": "Writing unit and integration tests to ensure code reliability in a TypeScript environment."
+  },
+  {
+    "name": "Design Patterns",
+    "description": "Introduction to architectural patterns like Singleton, Factory, and Observer to solve common software design problems."
+  },
+  {
+    "name": "Intro to Backend & Express",
+    "description": "Setting up server-side logic using Node.js and Express with TypeScript integration."
+  },
+  {
+    "name": "Template Engines & Filesystem",
+    "description": "Server-side rendering and interacting with the local server filesystem for data storage."
+  },
+  {
+    "name": "MVC Architecture",
+    "description": "Organizing backend code into Model-View-Controller layers for scalability and maintainability."
+  },
+  {
+    "name": "SQL Basics & SQLite",
+    "description": "Relational database fundamentals, writing queries, and managing data with SQLite."
+  },
+  {
+    "name": "NestJS Framework",
+    "description": "Building enterprise-grade backends using modules, controllers, and providers in the NestJS ecosystem."
+  },
+  {
+    "name": "DB Integration & RESTful APIs",
+    "description": "Connecting NestJS to databases and designing standardized REST API endpoints."
+  },
+  {
+    "name": "Authentication & Swagger",
+    "description": "Implementing secure login systems (JWT/OAuth) and auto-generating API documentation with Swagger."
+  },
+  {
+    "name": "NestJs Project",
+    "description": "Applying NestJS concepts to build a functional backend application."
+  },
+  {
+    "name": "Docker & DevOps (CI/CD)",
+    "description": "Containerizing applications with Docker and setting up automated deployment pipelines."
+  },
+  {
+    "name": "Next.js & App Router",
+    "description": "Modern frontend development with Next.js, focusing on file-based routing and the new App Router architecture."
+  },
+  {
+    "name": "Server Components & State Management",
+    "description": "Leveraging React Server Components (RSC) and managing global state using Zustand."
+  },
+  {
+    "name": "E2E Testing",
+    "description": "End-to-End testing strategies to simulate real user scenarios across the full stack."
+  },
+  {
+    "name": "Fullstack Project",
+    "description": "Bringing together frontend and backend skills to build a cohesive fullstack application."
+  },
+  {
+    "name": "Websockets & Real-time Communication",
+    "description": "Implementing bidirectional, low-latency communication between client and server."
+  },
+  {
+    "name": "AI Integration (OpenAI & Langchain)",
+    "description": "Connecting applications to LLMs and building complex AI chains for intelligent features."
+  },
+  {
+    "name": "Data Structures & Implementation",
+    "description": "Practical exercises in implementing and optimizing stacks, queues, linked lists, and trees."
+  },
+  {
+    "name": "Capstone Project",
+    "description": "The final intensive phase: pitching, designing, and building a professional-grade fullstack application."
+  }
+]

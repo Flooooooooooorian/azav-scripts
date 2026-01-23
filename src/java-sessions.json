@@ -32,6 +32,10 @@
     "description": "Command line automation and setting up automated build pipelines."
   },
   {
+    "name": "Recap Project",
+    "description": "Applying learned concepts in a small project to reinforce understanding. Topic Password Validator."
+  },
+  {
     "name": "Class and Object",
     "description": "The fundamentals of Object-Oriented Programming (OOP) and blueprints for data."
   },
@@ -56,6 +60,10 @@
     "description": "Using immutable data carriers and precise financial calculations."
   },
   {
+    "name": "Recap Project",
+    "description": "Applying learned concepts in a small project to reinforce understanding. Topic Ordersystem."
+  },
+  {
     "name": "Enums & Optionals",
     "description": "Defining constant types and safely handling null values using the Optional wrapper."
   },
@@ -78,6 +86,10 @@
   {
     "name": "Date and Time API",
     "description": "Managing timestamps, time zones, and durations using the modern Java Time API."
+  },
+  {
+    "name": "Recap Project",
+    "description": "Applying learned concepts in a small project to reinforce understanding. Topic Ordersystem Advanced."
   },
   {
     "name": "HTTP & JSON",
@@ -108,6 +120,10 @@
     "description": "Testing the full application stack."
   },
   {
+    "name": "Recap Project",
+    "description": "Applying learned concepts in a small project to reinforce understanding. Topic Todo Backend."
+  },
+  {
     "name": "RestClient",
     "description": "Consuming external APIs using Spring's RestClient."
   },
@@ -118,6 +134,10 @@
   {
     "name": "ChatGPT API Integration",
     "description": "Connecting Java applications to Large Language Models for AI features."
+  },
+  {
+    "name": "Recap Project",
+    "description": "Applying learned concepts in a small project to reinforce understanding. Topic Todo Backend Advanced."
   },
   {
     "name": "HTML",
@@ -164,16 +184,36 @@
     "description": "Using the Axios library to connect the React frontend to the Spring Boot backend."
   },
   {
+    "name": "Recap Project",
+    "description": "Applying learned concepts in a small project to reinforce understanding. Topic Todo Frontend."
+  },
+  {
+    "name": "Team Project",
+    "description": "Collaborative development of a fullstack application using Java and React."
+  },
+  {
     "name": "Clean Code & Sonarcloud",
     "description": "Maintaining high code quality and using automated analysis tools."
+  },
+  {
+    "name": "Team Project",
+    "description": "Collaborative development of a fullstack application using Java and React."
   },
   {
     "name": "Docker & Containerization",
     "description": "Packaging applications into containers for consistent deployment."
   },
   {
+    "name": "Team Project",
+    "description": "Collaborative development of a fullstack application using Java and React."
+  },
+  {
     "name": "Security & OAuth",
     "description": "Implementing authentication and authorization using modern standards."
+  },
+  {
+    "name": "Team Project",
+    "description": "Collaborative development of a fullstack application using Java and React."
   },
   {
     "name": "Capstone Project",
