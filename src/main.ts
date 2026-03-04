@@ -3,13 +3,14 @@ import axios from "axios";
 import wdSessions from "./wd-sessions.json" with {type: "json"};
 import javaSessions from "./java-sessions.json" with {type: "json"};
 import awdSessions from "./awd-sessions.json" with {type: "json"};
+import fssdSessions from "./fssd-sessions.json" with {type: "json"};
 
 const programIdWD = "68771e37-dbaa-4683-bf2a-62e59d902dab"
 const programIdJava = "edf47a02-7422-45aa-ab50-00dfc324536b"
 const programIdAWD = "716e482f-ce3c-45ab-827f-8152fb8e37cc"
 const programIdFSSD = "15fc2f83-9fb6-4f3b-99a1-8c3e6fdb27af";
 
-const apiKey = "Bearer "
+const apiKey = "Bearer <>"
 
 const webCoachIds = [
     "ee0dd5aa-852e-4f2a-852f-53b069d7cdca",
@@ -35,6 +36,7 @@ async function createSession(sessionTitle: string, sessionDescription: string, p
     }
 
     const requestConfig: AxiosRequestConfig = {
+
         headers: {
             authorization: apiKey,
             Referer: "https://neuefische.app.azav-pilot.de/",
@@ -72,7 +74,7 @@ async function createSession(sessionTitle: string, sessionDescription: string, p
         return response;
     } catch (e) {
         console.error("Error creating session:", sessionTitle);
-        throw e;
+        console.error(e)
     }
 }
 
@@ -164,8 +166,9 @@ async function deleteSession(sessionId: string) {
         const response = await axios.post("https://api.azav-pilot.de/api", requestBody, requestConfig);
         console.log("Session deleted successfully:", sessionId);
         return response;
-    } catch {
+    } catch (e) {
         console.error("Error deleting session:", sessionId);
+        console.error(e)
     }
 }
 
@@ -197,13 +200,14 @@ async function getProgram(programId: string) {
 }
 
 // DELETE SESSIONS
-//const programResponse = await getProgram()
-//console.log(programResponse.data.data.programCurriculum.program.topics)
-//for (let i = 0; i < programResponse.data.data.programCurriculum.program.topics.length; i++) {
+// const programResponse = await getProgram(programIdFSSD)
+// console.log(programResponse.data.data.programCurriculum.program.topics)
+// for (let i = 0; i < programResponse.data.data.programCurriculum.program.topics.length; i++) {
 //    await deleteSession(programResponse.data.data.programCurriculum.program.topics[i].id);
 //    await sleep(1000)
-//}
+// }
 
 
-//CREATE SeSSIONS
-//createSessions(programIdFSSD, wdSessions)
+//CREATE SESSIONS
+await createSessions(programIdFSSD, fssdSessions)
+// await createSessions(programIdFSSD, awdSessions)
